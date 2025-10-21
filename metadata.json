@@ -1,0 +1,5 @@
+{
+  "name": "R Tally - Movie Streaming",
+  "description": "A modern, visually appealing movie streaming and download website created with React and Tailwind CSS, inspired by popular streaming platforms. Features a dynamic homepage, detailed movie pages, and a sleek dark-mode UI.",
+  "requestFramePermissions": []
+}
